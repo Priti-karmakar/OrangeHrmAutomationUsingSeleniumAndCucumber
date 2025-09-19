@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project name="maven-antrun-" default="main"  >
+<target name="main">
+  <mkdir dir="D:\Selenium\OrangeLabHrm/target/src/main/resources"/>
+  <copy todir="D:\Selenium\OrangeLabHrm/target/src/main/resources">
+    <fileset includes="testng.xml" dir="D:\Selenium\OrangeLabHrm/src/main/resources/"/>
+  </copy>
+  <mkdir dir="D:\Selenium\OrangeLabHrm/target/src/main/resources"/>
+  <copy todir="D:\Selenium\OrangeLabHrm/target/src/main/resources">
+    <fileset includes="config.properties" dir="D:\Selenium\OrangeLabHrm/src/main/resources/"/>
+  </copy>
+</target>
+</project>
